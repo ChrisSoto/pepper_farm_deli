@@ -33,14 +33,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
   <meta property="og:title" content="{{ title or home.metaTitle }}" />
   <meta property="og:description" content="{{ description or home.metaDescription }}" />
-  <meta property="og:image" content="{{ featuredImage or site.logo }}" />
+  <meta property="og:image" content="{% if featuredImage and featuredImage[0] == '/' %}{{ site.url }}{{ featuredImage }}{% else %}{{ featuredImage or site.logo }}{% endif %}" />
   <meta property="og:url" content="{{ site.url }}{{ page.url }}" />
   <meta property="og:type" content="{{ 'article' if '/blog/' in page.url and page.url != '/blog/' else 'website' }}" />
   <meta property="og:site_name" content="Pepper Farm Deli" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="{{ title or home.metaTitle }}" />
   <meta name="twitter:description" content="{{ description or home.metaDescription }}" />
-  <meta name="twitter:image" content="{{ featuredImage or site.logo }}" />
+  <meta name="twitter:image" content="{% if featuredImage and featuredImage[0] == '/' %}{{ site.url }}{{ featuredImage }}{% else %}{{ featuredImage or site.logo }}{% endif %}" />
 
   <script type="application/ld+json">{% include "partials/restaurant-schema.njk" %}</script>
 

@@ -7,13 +7,33 @@ layout: "base.njk"
 <div class="section mb-18 px-2 lg:px-0">
   <div class="flex flex-col">
 
-    <h1 class="text-5xl font-bold my-8 text-center deli-grad-text uppercase">Contact Us</h1>
+    <h1 class="text-5xl font-bold my-8 text-center deli-grad-text">Visit Pepper Farm Deli in Santee</h1>
 
-    <p class="mb-8 text-center">
-      If you have any questions, please fill out the form below and we will get back to you as soon as possible.
+    <p class="mb-8 text-center max-w-3xl mx-auto">
+      Find our neighborhood deli on Town Center Parkway in Santee. Check our hours, get directions, call with a question, or send our team a message.
     </p>
 
   </div>
+
+  <section class="grid md:grid-cols-3 gap-5 mb-10" aria-label="Pepper Farm Deli location and hours">
+    <div class="bg-white border border-zinc-200 rounded-lg p-6">
+      <h2 class="text-2xl font-bold mb-3">Our Santee location</h2>
+      <address class="not-italic mb-4">235 Town Center Parkway, Suite H<br>Santee, CA 92071</address>
+      <a class="text-lime-800 font-semibold underline" href="https://maps.google.com/?q=Pepper+Farm+Deli+235+Town+Center+Parkway+Santee+CA">Get directions</a>
+    </div>
+    <div class="bg-white border border-zinc-200 rounded-lg p-6">
+      <h2 class="text-2xl font-bold mb-3">Hours</h2>
+      <p>Monday–Saturday: 8:00 a.m.–7:00 p.m.</p>
+      <p>Sunday: 8:00 a.m.–5:00 p.m.</p>
+      <p class="mt-3">Breakfast starts at 8:00 a.m. daily. Call to confirm item availability.</p>
+    </div>
+    <div class="bg-white border border-zinc-200 rounded-lg p-6">
+      <h2 class="text-2xl font-bold mb-3">Call or order</h2>
+      <p class="mb-3"><a class="text-lime-800 font-semibold underline" href="tel:+16192018129">619-201-8129</a></p>
+      <p class="mb-4">Questions about the menu, pickup, or catering? Call us or send a message below.</p>
+      <a class="text-lime-800 font-semibold underline" href="/menu/">Browse the deli menu</a>
+    </div>
+  </section>
 
   {% include "partials/contact-form.njk" %}
 

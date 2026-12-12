@@ -18,7 +18,7 @@ const postmark = require("postmark");
 initializeApp();
 
 exports.addPPDContact = onRequest(
-    {cors: ["http://localhost:8080", "https://pepperfarmdeli.com"]},
+    {cors: ["http://localhost:5000", "https://pepperfarmdeli.com", "https://www.pepperfarmdeli.com"]},
     async (request, response) => {
       debug("log add contact - 99", request.body);
       const {name, email, phone, question} = request.body;
@@ -44,7 +44,7 @@ exports.addPPDContact = onRequest(
 
 
 exports.addPPDCateringContact = onRequest(
-    {cors: ["http://localhost:8080", "https://pepperfarmdeli.com"]},
+    {cors: ["http://localhost:5000", "https://pepperfarmdeli.com", "https://www.pepperfarmdeli.com"]},
     async (request, response) => {
       debug("log add catering - 69", request.body);
       const {
